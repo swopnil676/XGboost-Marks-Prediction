@@ -79,19 +79,9 @@ The models are evaluated using:
 ```text
 XGboost-Marks-Prediction/
 │
-├── data/
-│   ├── Student_Marks.csv
-│   └── Student_Marks_Cleaned.csv
-│
-├── models/
-│   └── best_xgboost_model.pkl
-│
-├── notebooks/
-│   └── model_training.ipynb
-│
-├── images/
-│   └── app-preview.png
-│
+│── Student_Marks.csv
+│── best_xgboost_model.pkl
+│── model_training.ipynb
 ├── app.py
 ├── requirements.txt
 └── README.md
